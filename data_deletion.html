@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Data Safety &amp; Deletion — KP Stellar Prime: AI Astrology</title>
+  <meta name="description" content="Data Safety declaration and step-by-step local data deletion instructions for KP Stellar Prime: AI Astrology (com.kpstellarprime.astrology)." />
+  <meta name="theme-color" content="#043D2E" />
+  <link rel="icon" type="image/png" href="./app_icon_512.png" />
+  <style>
+    :root {
+      --emerald-950: #021C16;
+      --emerald-900: #043D2E;
+      --emerald-800: #065F46;
+      --gold-500: #C89B1E;
+      --gold-300: #F3DC92;
+      --gold-100: #FDF6DF;
+      --bg: #F4FAF6;
+      --card: #FFFFFF;
+      --ink: #08241C;
+      --muted: #45655B;
+      --border: rgba(200, 155, 30, 0.42);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Nirmala UI", "Latha", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.68;
+    }
+    .topbar {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(2, 28, 22, 0.95);
+      backdrop-filter: blur(10px);
+      border-bottom: 1.5px solid rgba(200, 155, 30, 0.55);
+    }
+    .topbar-inner {
+      max-width: 920px; margin: 0 auto; padding: 10px 16px;
+      display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+    }
+    .back-link { color: var(--gold-300); font-size: 13.5px; font-weight: 800; text-decoration: none; }
+    .back-link:hover { color: #FFFFFF; }
+    .nav-mini { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; }
+    .nav-mini a { color: rgba(255,255,255,0.86); font-size: 12.5px; font-weight: 700; text-decoration: none; }
+    .nav-mini a:hover { color: var(--gold-300); }
+    header {
+      background: linear-gradient(135deg, var(--emerald-950), var(--emerald-900), var(--emerald-800));
+      color: #FFFFFF; padding: 34px 18px 28px; border-bottom: 3px solid var(--gold-500); text-align: center;
+    }
+    .header-logo {
+      width: 66px; height: 66px; border-radius: 16px; border: 2px solid var(--gold-500);
+      box-shadow: 0 8px 24px rgba(0,0,0,0.36); margin-bottom: 10px; object-fit: cover;
+    }
+    header h1 { margin: 0 0 6px; font-size: clamp(22px, 3.6vw, 30px); font-weight: 900; }
+    header p { margin: 0; color: var(--gold-300); font-size: 14px; font-weight: 700; }
+    main { max-width: 920px; margin: 26px auto 48px; padding: 0 16px; }
+    .card {
+      background: var(--card); border: 1.3px solid var(--border); border-radius: 18px;
+      padding: 24px 22px; margin-bottom: 18px; box-shadow: 0 8px 24px rgba(4,61,46,0.06);
+    }
+    .card h2 {
+      margin: 0 0 12px; font-size: 18.5px; font-weight: 900; color: var(--emerald-900);
+      border-left: 4px solid var(--gold-500); padding-left: 10px;
+    }
+    .ok-banner {
+      background: #E8F7EF; border: 1.4px solid #16A34A; border-radius: 14px;
+      padding: 15px 18px; margin-bottom: 18px; color: #064E3B; font-size: 14.5px;
+    }
+    .ta-box {
+      margin-top: 12px; padding: 12px 14px; border-radius: 12px;
+      background: #F0F9F4; border-left: 3.5px solid var(--emerald-800); font-size: 14px;
+    }
+    table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 14px; }
+    th, td { border: 1px solid rgba(4,61,46,0.16); padding: 10px 12px; text-align: left; }
+    th { background: #E9F5EE; color: var(--emerald-900); font-weight: 900; }
+    ol, ul { margin: 8px 0 10px 20px; padding: 0; }
+    li { margin-bottom: 7px; font-size: 14.5px; }
+    footer {
+      background: linear-gradient(135deg, var(--emerald-950), var(--emerald-900));
+      color: rgba(255,255,255,0.88); border-top: 3px solid var(--gold-500);
+      padding: 24px 16px; text-align: center; font-size: 13px;
+    }
+    footer a { color: var(--gold-300); font-weight: 800; margin: 0 10px; }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="topbar-inner">
+      <a class="back-link" href="./index.html">← Back to KP Stellar Prime</a>
+      <div class="nav-mini">
+        <a href="./privacy_policy.html">Privacy Policy</a>
+        <a href="./terms.html">Terms &amp; Disclaimer</a>
+        <a href="./index.html#support">Support</a>
+      </div>
+    </div>
+  </div>
+
+  <header>
+    <img class="header-logo" src="./app_icon_512.png" alt="KP Stellar Prime Logo" onerror="this.style.display='none'" />
+    <h1>Data Safety &amp; Local Data Deletion</h1>
+    <p>KP Stellar Prime: AI Astrology — தரவு பாதுகாப்பு &amp; நீக்க வழிகாட்டி</p>
+  </header>
+
+  <main>
+    <div class="ok-banner">
+      <strong>Zero Developer-Server Data Collection:</strong> <strong>KP Stellar Prime: AI Astrology</strong> does <strong>not</strong> require user registration or login, does <strong>not</strong> collect or upload your birth charts to any developer server, and contains <strong>zero ads or analytics trackers</strong>. All saved horoscopes reside strictly on your own Android device.
+    </div>
+
+    <section class="card">
+      <h2>1. Google Play Data Safety Summary</h2>
+      <table>
+        <thead>
+          <tr><th>Data Category</th><th>Collected by Developer?</th><th>Storage Location</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>User Accounts / Login / Phone / Email</td><td><strong>No (Not Required)</strong></td><td>None</td></tr>
+          <tr><td>Saved Horoscopes, Notes &amp; PDFs</td><td><strong>No</strong></td><td>100% Local on User's Android Device (SQLite Vault)</td></tr>
+          <tr><td>Advertising ID / Analytics / Trackers</td><td><strong>No (Zero Ads)</strong></td><td>None</td></tr>
+          <tr><td>Optional Personal AI API Keys (BYOK)</td><td><strong>No</strong></td><td>Local Device Only (optional user-configured HTTPS to chosen AI provider with anonymized planetary math only)</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>2. How to Delete Your Data Anytime (100% Under Your Control)</h2>
+      <ol>
+        <li><strong>Delete Individual Saved Horoscopes:</strong> Open <strong>KP Stellar Prime</strong> → tap the <strong>Saved Charts (சேமித்த ஜாதகங்கள்)</strong> folder icon → swipe or tap the <strong>Delete</strong> icon next to any chart to remove it permanently from the local SQLite database and vault.</li>
+        <li><strong>Delete Optional Local Backup Files:</strong> If you exported manual backup JSON files, open Android Files → <code>Documents/KPStellarPrime/</code> and delete any backup files you no longer need.</li>
+        <li><strong>Clear All Local App Data:</strong> Open Android <strong>Settings → Apps → KP Stellar Prime → Storage &amp; cache → Clear storage</strong>, or uninstall the app.</li>
+      </ol>
+      <div class="ta-box">
+        <strong>தமிழ் வழிகாட்டி:</strong> எங்கள் சர்வருக்கு எந்தத் தனிப்பட்ட தகவலும் அனுப்பப்படுவதில்லை என்பதால், உங்கள் போனிலேயே <strong>சேமித்த ஜாதகங்கள்</strong> பக்கத்தில் தனி ஜாதகத்தை நீக்கலாம்; அல்லது Android <strong>Settings → Apps → KP Stellar Prime → Clear Storage</strong> மூலம் அனைத்துத் தரவையும் உடனடியாக நீக்கலாம்.
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>3. Need Assistance?</h2>
+      <p>If you have any questions about privacy, data safety, or backups, contact our support team directly:</p>
+      <ul>
+        <li><strong>Support Phone:</strong> <a href="tel:+917639516779" style="color:#043D2E;font-weight:800;">+91 76395 16779</a></li>
+        <li><strong>Support Email:</strong> <a href="mailto:kpstellarprime@gmail.com" style="color:#043D2E;font-weight:800;">kpstellarprime@gmail.com</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <div>
+      <a href="./index.html">Home</a>
+      <a href="./privacy_policy.html">Privacy Policy</a>
+      <a href="./terms.html">Terms &amp; Disclaimer</a>
+    </div>
+    <p style="margin:10px 0 0;color:var(--gold-100);font-weight:800;">© 2026 KP Stellar Prime — All Rights Reserved</p>
+  </footer>
+</body>
+</html>

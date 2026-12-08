@@ -1,0 +1,16 @@
+{
+  "name": "KP Stellar Prime: AI Astrology",
+  "short_name": "KP Stellar Prime",
+  "description": "Precision Krishnamurti Paddhati (KP) Stellar Astrology in 10 languages with 12 Placidus Cusps (4th Sub-Lord), Mandi, Agam/Puram Graphs, KP 200-Point Marriage Matching, Live Panchangam, 9 Free AI Engines & A4 Color PDFs.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#021C16",
+  "theme_color": "#043D2E",
+  "icons": [
+    {
+      "src": "./app_icon_512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
